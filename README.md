@@ -34,6 +34,12 @@ npm run server
 2. Go to **Dashboards** and open **Provisioned Metric Panel dashboard**.
 3. Verify that the panel on the left displays **Developed by Mehmet Mert Seyhan**.
 
+## Live ESP32 Dashboard
+
+The live demo uses a BME280 connected to an ESP32. Measurements reach Grafana over USB, and the dashboard refreshes every five seconds. The provisioned TestData dashboard runs without hardware.
+
+![Live ESP32 temperature graph, report controls, and the ten latest timestamped measurements in Grafana](docs/live-esp32.png)
+
 ## Export and Share Temperature Data
 
 The provisioned dashboard uses sample temperatures from Grafana TestData. The ESP32 is optional.
