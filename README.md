@@ -33,3 +33,12 @@ npm run server
 1. Open [Grafana](http://localhost:3000) in your browser.
 2. Go to **Dashboards** and open **Provisioned Metric Panel dashboard**.
 3. Verify that the panel on the left displays **Developed by Mehmet Mert Seyhan**.
+
+## Export and Share Temperature Data
+
+The provisioned dashboard uses sample temperatures from Grafana TestData. The ESP32 is optional.
+
+Set **From** and **To** to include only measurements in the selected interval. The fields use your browser’s local time and include both endpoints. Leave either field blank for an open end or both fields blank to include all measurements returned by the panel query. The range only filters measurements that Grafana has already returned; it does not fetch older data.
+
+- **Download Excel** saves the selected measurements as `temperature-readings.xlsx`, with UTC timestamps, numeric temperatures, and an average.
+- **Share via Gmail** opens a prefilled Gmail draft with a summary of the same selected measurements. Sign in to Gmail if prompted. Enter the recipient and send it yourself. You can attach the downloaded workbook manually.
